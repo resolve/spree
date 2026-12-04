@@ -1,4 +1,4 @@
-FROM rlister/ruby:2.1.5
+FROM rlister/ruby:2.3.3
 MAINTAINER Ric Lister <ric@spreecommerce.com>
 
 RUN DEBIAN_FRONTEND=noninteractive \
